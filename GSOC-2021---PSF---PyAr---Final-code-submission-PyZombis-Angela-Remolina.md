@@ -48,7 +48,6 @@ I tried 3 alternatives to refactor this lecture ([1](https://github.com/PyAr/PyZ
 
 | Commit   | Date       | Summary                                            | Stats                                              |
 | -------- | ---------- | -------------------------------------------------- | -------------------------------------------------- | 
-| 8957eeff | 2021-08-15 | Merge branch 'PyAr:master' into quiz-numeration    |
 | 6b85f1cd | 2021-08-15 | test Q14->Q13                                      | 1 file changed, 6 insertions(+), 6 deletions(-)
 | f6689be8 | 2021-08-15 | test Q13->Q12                                      | 1 file changed, 6 insertions(+), 6 deletions(-)
 | 4bbb8c79 | 2021-08-15 | test Q12->Q11                                      | 1 file changed, 6 insertions(+), 6 deletions(-)
@@ -62,14 +61,10 @@ I tried 3 alternatives to refactor this lecture ([1](https://github.com/PyAr/PyZ
 | 78ab51ba | 2021-08-15 | rename quiz 9 to quiz 8                            | 1 file changed, 0 insertions(+), 0 deletions(-)
 | 7f44c8e5 | 2021-08-15 | tab and ac ids for quiz 9 to quiz 8                | 1 file changed, 12 insertions(+), 12 deletions(-)
 | 8ea18529 | 2021-08-15 | Split TWP50                                        | 7 files changed, 386 insertions(+), 373 deletions(-)
-| 31952339 | 2021-08-14 | Merge branch 'master' into split-TWP65             |
-| 9682bdd1 | 2021-08-14 | Merge branch 'master' into Split-TWP60             |
 | 617fe514 | 2021-08-04 | split TWP65                                        | 6 files changed, 228 insertions(+), 285 deletions(-)
 | b8141dbb | 2021-08-04 | Split TWP60                                        | 8 files changed, 479 insertions(+), 583 deletions(-)
 | f1513981 | 2021-08-04 | remove debug view                                  | 1 file changed, 2 deletions(-)
 | fdf72f33 | 2021-08-04 | Split TWP45                                        | 9 files changed, 365 insertions(+), 366 deletions(-)
-| 0f7f19a5 | 2021-08-03 | Merge branch 'master' into Split-TWP58             |
-| 30bc23f0 | 2021-08-03 | Merge branch 'master' into split-TWP56             |
 | 77ef7aa1 | 2021-08-03 | split TWP58                                        | 4 files changed, 68 insertions(+), 84 deletions(-)
 | 64441eff | 2021-08-03 | split TWP56                                        | 6 files changed, 198 insertions(+), 222 deletions(-)
 | 0a1ebe42 | 2021-08-02 | Split TWP54                                        | 6 files changed, 137 insertions(+), 171 deletions(-)
@@ -77,37 +72,10 @@ I tried 3 alternatives to refactor this lecture ([1](https://github.com/PyAr/PyZ
 | 1f1e6dc3 | 2021-07-31 | Split TWP47                                        | 8 files changed, 369 insertions(+), 407 deletions(-)
 | ebd77873 | 2021-07-30 | translating "Banco de dados"                       | 3 files changed, 4 insertions(+), 8 deletions(-)
 | 375deb9e | 2021-07-30 | split TWP42                                        | 5 files changed, 135 insertions(+), 143 deletions(-)
-| 4a967746 | 2021-07-28 | Merge branch 'master' into split-TWP38             |
-| 046bfcb7 | 2021-07-28 | Merge branch 'master' into split-TWP37             |
-| 9af44009 | 2021-07-28 | Merge branch 'master' into split-TWP35             |
-| 91f3e7b7 | 2021-07-28 | Merge branch 'master' into split-TWP33             |
-| 90a46b27 | 2021-07-28 | Merge branch 'master' into split-TWP30             |
-| 77d7d5d3 | 2021-07-28 | Merge branch 'master' into split-TWP25             |
-| 33be845f | 2021-07-26 | Merge branch 'master' into split-TWP23             |
-| 4aa19863 | 2021-07-26 | Merge branch 'master' into split-TWP20             |
-| 8f9fd7b5 | 2021-07-26 | Merge branch 'master' into split-TWP18             |
-| 1f5b8e60 | 2021-07-26 | Merge branch 'master' into split-TWP20             |
-| 90f58ffd | 2021-07-26 | Merge branch 'master' into split-TWP18             |
-| 7197a6b3 | 2021-07-26 | Merge branch 'master' into split-TWP17             |
 | 3950a15b | 2021-07-26 | avoid conflicts with master                        | 1 file changed, 5 insertions(+), 5 deletions(-)
 | d5b4dc6d | 2021-07-26 | avoid conflicts with master                        | 1 file changed, 4 insertions(+), 4 deletions(-)
 | c0e7378c | 2021-07-26 | avoid conflicts with master                        | 1 file changed, 3 insertions(+), 3 deletions(-)
-| ce8e296b | 2021-07-26 | Merge branch 'master' into split-TWP15             |
-| e071507d | 2021-07-26 | Merge branch 'master' into Split-TWP10             |
-| c5c60566 | 2021-07-26 | delete :numbered: from TWP40                       | 1 file changed, 1 deletion(-)
 | f7132785 | 2021-07-26 | delete :numbered:                                  | 1 file changed, 1 deletion(-)
-| 1306c2b0 | 2021-07-26 | delete :numbered:                                  | 1 file changed, 1 deletion(-)
-| 71a8b429 | 2021-07-26 | delete :numbered:                                  | 1 file changed, 1 deletion(-)
-| ae6e46b8 | 2021-07-26 | delete :numbered:                                  | 1 file changed, 1 deletion(-)
-| 71351137 | 2021-07-26 | delete :numbered:                                  | 1 file changed, 1 deletion(-)
-| 9647ff0f | 2021-07-26 | delete :numbered:                                  | 1 file changed, 1 deletion(-)
-| da7306e8 | 2021-07-26 | delete :numbered:                                  | 1 file changed, 1 deletion(-)
-| 41a214fd | 2021-07-26 | delete :numbered:                                  | 1 file changed, 1 deletion(-)
-| ff45aeec | 2021-07-26 | delete :numbered:                                  | 1 file changed, 1 deletion(-)
-| 96fb3926 | 2021-07-26 | delete :numbered:                                  | 1 file changed, 1 deletion(-)
-| 17990fff | 2021-07-26 | delete :numbered:                                  | 1 file changed, 1 deletion(-)
-| 4e5bcd8d | 2021-07-26 | delete :numbered:                                  | 1 file changed, 1 deletion(-)
-| 17fa6088 | 2021-07-26 | delete :numbered:                                  | 1 file changed, 1 deletion(-)
 | 0b37db17 | 2021-07-24 | split TWP38                                        | 7 files changed, 215 insertions(+), 213 deletions(-)
 | 304ed30f | 2021-07-24 | split TWP37                                        | 9 files changed, 418 insertions(+), 391 deletions(-)
 | 4f1ab3d7 | 2021-07-24 | Split TWP35                                        | 7 files changed, 192 insertions(+), 179 deletions(-)
@@ -131,7 +99,6 @@ I tried 3 alternatives to refactor this lecture ([1](https://github.com/PyAr/PyZ
 | 0ebde9f9 | 2021-07-19 | delete whitespaces                                 | 4 files changed, 4 insertions(+), 4 deletions(-)
 | 26bb3865 | 2021-07-19 | Update _sources/lectures/TWP23.rst                 | 1 file changed, 1 insertion(+), 1 deletion(-)
 | 1146ed43 | 2021-07-19 | Update _sources/lectures/TWP17.rst                 | 1 file changed, 1 insertion(+), 1 deletion(-)
-| 0935be4d | 2021-07-17 | Merge branch 'toctree' of https://github.com/angelasofiaremolinagutierrez/PyZombis into toctree |
 | eec26d3e | 2021-07-17 | add keywords activecode                            | 10 files changed, 27 insertions(+), 17 deletions(-)
 | d1eb481c | 2021-07-16 | Delete debug comments and tool                     | 1 file changed, 5 deletions(-)
 | 04163ef2 | 2021-07-16 | flake 8                                            | 1 file changed, 2 insertions(+)
@@ -163,10 +130,10 @@ I tried 3 alternatives to refactor this lecture ([1](https://github.com/PyAr/PyZ
 | 9a179e8a | 2021-03-31 | Eliminar espacios innecesarios.                    | 1 file changed, 2 insertions(+), 6 deletions(-)
 | 1e8865af | 2021-03-30 | Quiz1                                              | 1 file changed, 214 insertions(+)
 | d2d9a45c | 2021-03-30 | Fixed unit test exercise 3-Quiz 1                  | 1 file changed, 2 insertions(+), 2 deletions(-)
-| e9c95ee4 | 2021-03-30 | Merge branch 'master' of https://github.com/angelasofiaremolinagutierrez/PyZombis |
 | 6b3dcb53 | 2021-03-30 | Quiz 1 - Excercises 1, 2 and 4                     | 3 files changed, 85 insertions(+), 3 deletions(-)
 | 91a33eff | 2021-03-29 | Delete .vscode directory                           | 1 file changed, 3 deletions(-)
 | c56ac680 | 2021-03-29 | Fixed identation bugs and some translations.       | 3 files changed, 22 insertions(+), 17 deletions(-)
 
-Code to get git log:
+Command to get git log:
+
 `git log --pretty=format:"| %h | %as | %<(50)%s | " --shortstat --author=angelasofiaremolinagutierrez@gmail.com --author=angela.remolina.2019@upb.edu.co`
