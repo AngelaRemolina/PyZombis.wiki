@@ -37,7 +37,10 @@ Here is an example of lecture TWP56 that was divided into 3 sublectures: [commit
 This same procedure was done with all lectures of the course.
 
 #### Final result:
-![PyZombis](https://i.postimg.cc/prkBQ5JR/pyzombis-final.gif)
+
+![PyZombisPage](https://i.postimg.cc/prkBQ5JR/pyzombis-final.gif)
+
+[PyZombisPage](https://i.postimg.cc/prkBQ5JR/pyzombis-final.gif)
 
 In the gif above you can see:
 * An introduction video that was added in the index page.
@@ -58,6 +61,7 @@ I tried 3 alternatives to refactor this lecture ([1](https://github.com/PyAr/PyZ
 
 ### Git log table to PyZombis master:
 The next table is a summary of the result of the git log with the most important commits to PyZombis master, to get the full commit report do:
+
 `git log --pretty=format:"| %h | %as | %<(50)%s | " --shortstat --author=angelasofiaremolinagutierrez@gmail.com --author=angela.remolina.2019@upb.edu.co`
 
 
@@ -76,11 +80,8 @@ The next table is a summary of the result of the git log with the most important
 | 931ecc2a | 2021-07-21 | activecode and codelens ids                        | 9 files changed, 27 insertions(+), 26 deletions(-)
 | d3a87d37 | 2021-07-20 | split lecture TWP05                                | 19 files changed, 719 insertions(+), 730 deletions(-)
 | dd03736e | 2021-07-19 | Review fixes                                       | 3 files changed, 12 insertions(+), 10 deletions(-)
-| 0ebde9f9 | 2021-07-19 | delete whitespaces                                 | 4 files changed, 4 insertions(+), 4 deletions(-)
 | eec26d3e | 2021-07-17 | add keywords activecode                            | 10 files changed, 27 insertions(+), 17 deletions(-)
-| fbdf4aaa | 2021-07-16 | rename test_TWP45                                  | 1 file changed, 0 insertions(+), 0 deletions(-)
 | f23ec9ee | 2021-07-16 | update_playwright_test                             | 3 files changed, 18 insertions(+), 3 deletions(-)
-| 1cd36dd4 | 2021-07-16 | TWP40 splitted                                     | 15 files changed, 379 insertions(+), 390 deletions(-)
 | 659f19c0 | 2021-07-16 | adding suggestions                                 | 1 file changed, 11 insertions(+), 22 deletions(-)
 | 023e8cdd | 2021-07-15 | Styling title                                      | 1 file changed, 9 insertions(+), 5 deletions(-)
 | e511b69f | 2021-07-14 | Suggestion                                         | 1 file changed, 1 insertion(+), 1 deletion(-)
@@ -106,6 +107,7 @@ The next table is a summary of the result of the git log with the most important
 
 ### Git log table to my RunestoneComponents fork master branch:
 The next table is a summary of the result of the git log with the most important commits to RunestoneComponents master, to get the full commit report do:
+
 `git log --pretty=format:"| %h | %as | %<(50)%s | " --shortstat --author=angelasofiaremolinagutierrez@gmail.com --author=angela.remolina.2019@upb.edu.co`
 
 | Commit   | Date       | Summary                                            | Stats                                              |
