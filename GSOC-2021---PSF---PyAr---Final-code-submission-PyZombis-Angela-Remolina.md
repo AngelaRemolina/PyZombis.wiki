@@ -18,6 +18,7 @@ From what was originally proposed I accomplished:
 
 #### Final result:
 ![Brython Activecode](https://i.postimg.cc/zfzj2j3K/brython-activecode.gif)
+
 In the gif above you can see an activecode block working with Brython syntax.
 
 ### From the [second milestone](https://github.com/angelasofiaremolinagutierrez/PyZombis/milestone/2?closed=1)
@@ -72,16 +73,12 @@ The next table is a summary of the result of the git log with the most important
 | 375deb9e | 2021-07-30 | split TWP42                                        | 5 files changed, 135 insertions(+), 143 deletions(-)
 | -------- | ---------- | Split lectures from TWP05 to TWP40                 | ---------------------------
 | c69f1f14 | 2021-07-23 | Update activecode and codelens ids                 | 4 files changed, 5 insertions(+), 5 deletions(-)
-| efbc1839 | 2021-07-23 | Update test_TWP23.py                               | 1 file changed, 10 insertions(+), 10 deletions(-)
-| def913cd | 2021-07-22 | Update test_TWP18.py                               | 1 file changed, 4 insertions(+), 4 deletions(-)
 | 931ecc2a | 2021-07-21 | activecode and codelens ids                        | 9 files changed, 27 insertions(+), 26 deletions(-)
 | d3a87d37 | 2021-07-20 | split lecture TWP05                                | 19 files changed, 719 insertions(+), 730 deletions(-)
 | dd03736e | 2021-07-19 | Review fixes                                       | 3 files changed, 12 insertions(+), 10 deletions(-)
 | eec26d3e | 2021-07-17 | add keywords activecode                            | 10 files changed, 27 insertions(+), 17 deletions(-)
 | f23ec9ee | 2021-07-16 | update_playwright_test                             | 3 files changed, 18 insertions(+), 3 deletions(-)
-| 659f19c0 | 2021-07-16 | adding suggestions                                 | 1 file changed, 11 insertions(+), 22 deletions(-)
 | 023e8cdd | 2021-07-15 | Styling title                                      | 1 file changed, 9 insertions(+), 5 deletions(-)
-| e511b69f | 2021-07-14 | Suggestion                                         | 1 file changed, 1 insertion(+), 1 deletion(-)
 | 450eecae | 2021-07-14 | center-video                                       | 1 file changed, 12 insertions(+)
 | eef2128b | 2021-07-13 | Add intro video                                    | 1 file changed, 7 insertions(+), 9 deletions(-)
 | da85a2b7 | 2021-07-11 | Translation mistake on TWP05                       | 1 file changed, 5 insertions(+), 4 deletions(-)
@@ -92,7 +89,6 @@ The next table is a summary of the result of the git log with the most important
 | 85a50dba | 2021-07-08 | Scroll to top                                      | 1 file changed, 15 insertions(+), 5 deletions(-)
 | 23ad232c | 2021-07-08 | Extra interpreter and redaction fix                | 1 file changed, 15 insertions(+), 4 deletions(-)
 | ce64d924 | 2021-06-07 | General navigation test with playwright            | 2 files changed, 14 insertions(+)
-| 0145d7f3 | 2021-05-24 | Formatting text in exercise 11 - Quiz 1            | 1 file changed, 1 insertion(+), 1 deletion(-)
 | e7f8be6e | 2021-05-22 | Fixing bugs on lectures TWP05.rst and TWP25.rst    | 2 files changed, 2 insertions(+), 2 deletions(-)
 | 9a179e8a | 2021-03-31 | Eliminar espacios innecesarios.                    | 1 file changed, 2 insertions(+), 6 deletions(-)
 | 1e8865af | 2021-03-30 | Quiz1                                              | 1 file changed, 214 insertions(+)
@@ -109,10 +105,8 @@ The next table is a summary of the result of the git log with the most important
 
 | Commit   | Date       | Summary                                            | Stats                                              |
 | -------- | ---------- | -------------------------------------------------- | -------------------------------------------------- | 
-| 1f73185d | 2021-08-16 | Delete debug files                                 | 2 files changed, 2 deletions(-)
 | 7899d658 | 2021-08-16 | General update                                     | 72 files changed, 332649 insertions(+), 7221 deletions(-)
 | 9d39b6b2 | 2021-08-09 | style fix                                          | 4 files changed, 6 insertions(+), 8 deletions(-)
-| 1c5d4a17 | 2021-08-09 | dist-folder                                        | 3 files changed, 15 insertions(+), 15 deletions(-)
 | a7c83445 | 2021-08-09 | Style fixes                                        | 1 file changed, 7 insertions(+), 7 deletions(-)
 | e61845e1 | 2021-08-09 | fix quotes bug                                     | 1 file changed, 4 insertions(+), 4 deletions(-)
 | f4ca3257 | 2021-08-03 | Revert "Merge branch 'RunestoneInteractive:master' into master" | 56 files changed, 269 insertions(+), 2286 deletions(-)
@@ -120,7 +114,6 @@ The next table is a summary of the result of the git log with the most important
 | ce6fd731 | 2021-07-28 | Sticky footer                                      | 1 file changed, 17 insertions(+), 7 deletions(-)
 | ed4ed4da | 2021-07-27 | Error pre style                                    | 1 file changed, 3 insertions(+)
 | e3b69332 | 2021-07-27 | page on top, output on bottom                      | 1 file changed, 13 insertions(+), 21 deletions(-)
-| 4f55ece9 | 2021-07-06 | dist folder for PR #16                             | 4 files changed, 48 insertions(+), 17 deletions(-)
 | d45250d0 | 2021-07-06 | Style corrections for console to display correctly | 1 file changed, 5 insertions(+), 1 deletion(-)
 | a7d1ae60 | 2021-06-18 | Concat using ${prog} instead of +prog+             | 1 file changed, 2 insertions(+), 2 deletions(-)
 | e6b44278 | 2021-06-15 | Add dist folder                                    | 35 files changed, 310267 insertions(+), 2 deletions(-)
