@@ -44,7 +44,7 @@ I tried 3 alternatives to refactor this lecture ([1](https://github.com/PyAr/PyZ
 * Here is my weekly blog for Python where I tracked week by week the advances and changes I was making: [My blog](https://blogs.python-gsoc.org/en/angelaremolinas-blog/)
 
 
-git log table to PyZombis master:
+### Git log table to PyZombis master:
 
 | Commit   | Date       | Summary                                            | Stats                                              |
 | -------- | ---------- | -------------------------------------------------- | -------------------------------------------------- | 
@@ -129,6 +129,8 @@ git log table to PyZombis master:
 | d3a87d37 | 2021-07-20 | split lecture TWP05                                | 19 files changed, 719 insertions(+), 730 deletions(-)
 | dd03736e | 2021-07-19 | Review fixes                                       | 3 files changed, 12 insertions(+), 10 deletions(-)
 | 0ebde9f9 | 2021-07-19 | delete whitespaces                                 | 4 files changed, 4 insertions(+), 4 deletions(-)
+| 26bb3865 | 2021-07-19 | Update _sources/lectures/TWP23.rst                 | 1 file changed, 1 insertion(+), 1 deletion(-)
+| 1146ed43 | 2021-07-19 | Update _sources/lectures/TWP17.rst                 | 1 file changed, 1 insertion(+), 1 deletion(-)
 | 0935be4d | 2021-07-17 | Merge branch 'toctree' of https://github.com/angelasofiaremolinagutierrez/PyZombis into toctree |
 | eec26d3e | 2021-07-17 | add keywords activecode                            | 10 files changed, 27 insertions(+), 17 deletions(-)
 | d1eb481c | 2021-07-16 | Delete debug comments and tool                     | 1 file changed, 5 deletions(-)
@@ -145,7 +147,10 @@ git log table to PyZombis master:
 | 023e8cdd | 2021-07-15 | Styling title                                      | 1 file changed, 9 insertions(+), 5 deletions(-)
 | e511b69f | 2021-07-14 | Suggestion                                         | 1 file changed, 1 insertion(+), 1 deletion(-)
 | 450eecae | 2021-07-14 | center-video                                       | 1 file changed, 12 insertions(+)
+| f4908b23 | 2021-07-14 | Update _sources/lectures/TWP17.rst                 | 1 file changed, 1 insertion(+), 1 deletion(-)
 | eef2128b | 2021-07-13 | Add intro video                                    | 1 file changed, 7 insertions(+), 9 deletions(-)
+| e0fdee79 | 2021-07-12 | Update _sources/lectures/TWP38.rst                 | 1 file changed, 1 insertion(+), 1 deletion(-)
+| da85a2b7 | 2021-07-11 | Translation mistake on TWP05                       | 1 file changed, 5 insertions(+), 4 deletions(-)
 | fe280f29 | 2021-07-10 | Test for TWP38 exercise                            | 1 file changed, 27 insertions(+), 44 deletions(-)
 | 97383f14 | 2021-07-10 | Change screenshots on TWP33 and TWP38. Duplicated titles | 12 files changed, 93 insertions(+), 232 deletions(-)
 | b73a8de0 | 2021-07-10 | Update TWP30.rst                                   | 1 file changed, 57 insertions(+), 96 deletions(-)
@@ -160,7 +165,8 @@ git log table to PyZombis master:
 | d2d9a45c | 2021-03-30 | Fixed unit test exercise 3-Quiz 1                  | 1 file changed, 2 insertions(+), 2 deletions(-)
 | e9c95ee4 | 2021-03-30 | Merge branch 'master' of https://github.com/angelasofiaremolinagutierrez/PyZombis |
 | 6b3dcb53 | 2021-03-30 | Quiz 1 - Excercises 1, 2 and 4                     | 3 files changed, 85 insertions(+), 3 deletions(-)
+| 91a33eff | 2021-03-29 | Delete .vscode directory                           | 1 file changed, 3 deletions(-)
+| c56ac680 | 2021-03-29 | Fixed identation bugs and some translations.       | 3 files changed, 22 insertions(+), 17 deletions(-)
 
-
-Code:
-`git log --pretty=format:"| %h | %as | %<(50)%s | " --shortstat --author=angelasofiaremolinagutierrez@gmail.com`
+Code to get git log:
+`git log --pretty=format:"| %h | %as | %<(50)%s | " --shortstat --author=angelasofiaremolinagutierrez@gmail.com --author=angela.remolina.2019@upb.edu.co`
