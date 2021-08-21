@@ -48,7 +48,6 @@ In the gif above you can see:
 ## What was left to do
 * I proposed a division so the menu on the index page look smaller from (41 subsections into 4) and also changing the style of blue hyperlinks to buttons. However this is still under discussion with my mentors. [Here is the PR](https://github.com/PyAr/PyZombis/pull/163) I opened for this change.
 * Some of the advance lectures still have code screenshots instead of interactive content. For instance, the lecture of databases: `TWP42: Bases de datos` that I was in charged of could not be concluded.
-
 I tried 3 alternatives to refactor this lecture ([1](https://github.com/PyAr/PyZombis/pull/171), [2](https://github.com/PyAr/PyZombis/pull/184) and [3](https://github.com/PyAr/PyZombis/pull/185)) but I ran out of time to fix it, however I left an issue with detail information of what was attempted to do. That way a future collaborator of PyZombis will be able to continue my work. Here is the [issue](https://github.com/PyAr/PyZombis/issues/193).
 
 ## General summary
