@@ -126,7 +126,8 @@ The next table is a summary of the result of the git log with the most important
 The next table is a summary of the result of the git log with the most important commits to PyZombis master, to get the full commit report do:
 `git log --pretty=format:"| %h | %as | %<(50)%s | " --shortstat --author=angelasofiaremolinagutierrez@gmail.com --author=angela.remolina.2019@upb.edu.co
 
-
+| Commit   | Date       | Summary                                            | Stats                                              |
+| -------- | ---------- | -------------------------------------------------- | -------------------------------------------------- | 
 | 3f27c973 | 2021-08-16 | Merge pull request #22 from angelasofiaremolinagutierrez/brython-update |
 | 1f73185d | 2021-08-16 | Delete debug files                                 | 2 files changed, 2 deletions(-)
 | af75bc04 | 2021-08-16 | Merge branch 'master' into brython-update          |
