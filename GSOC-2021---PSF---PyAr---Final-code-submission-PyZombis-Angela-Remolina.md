@@ -19,6 +19,7 @@ From what was originally proposed I accomplished:
 
 #### Final result:
 ![Brython Activecode](https://i.postimg.cc/zfzj2j3K/brython-activecode.gif)
+In the gif above you can see an activecode block working with Brython syntax.
 
 ### From the [second milestone](https://github.com/angelasofiaremolinagutierrez/PyZombis/milestone/2?closed=1)
 * Instead of showing only code blocks that explains what to do, and interactive interpreter was implemented so students could use it:
@@ -34,6 +35,14 @@ Here are some commits refering to this task:
 * I divided all lectures in the course into smaller sublectures. That way, when a student enters a lecture is not overwhelmed by a lot of content.
 Here is an example of lecture TWP56 that was divided into 3 sublectures: [commit](https://github.com/PyAr/PyZombis/commit/64441effd26f91b5e6dbfec22a3e7bfdb80785b3). 
 This same procedure was done with all lectures of the course.
+
+#### Final result:
+![PyZombis](https://i.postimg.cc/prkBQ5JR/pyzombis-final.gif)
+
+In the gif above you can see:
+* An introduction video that was added in the index page.
+* The interactive interpreter added for the first lecture.
+* The division structure for the first lecture that has 16 sublectures.
 
 ## What was left to do
 * Some of the advance lectures still have code screenshots instead of interactive content. For instance, the lecture of databases: `TWP42: Bases de datos` that I was in charged of could not be concluded.
