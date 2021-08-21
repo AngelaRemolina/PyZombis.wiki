@@ -1,6 +1,5 @@
 # Final Code Submission
 Hello to all readers! My name is Angela Remolina, I took part of GSOC 2021 with the organization: **Python Software Foundation** and the suborganization **Python Argentina**. This document has the records of everything that was accomplished by me during Google Summer of Code 2021 for the PyZombis project.
-
 ## What was proposed
 I proposed two milestones to improve the PyZombis course that were mostly accomplished.
 1. Build a Brython module from Runestone (that is the main tool to build the PyZombis course) that would help to implement advance exercises, such as GUI exercises, games and more.
@@ -38,14 +37,12 @@ This same procedure was done with all lectures of the course.
 
 #### Final result:
 
-![PyZombisPage](https://i.postimg.cc/prkBQ5JR/pyzombis-final.gif)
-
-[PyZombisPage](https://i.postimg.cc/prkBQ5JR/pyzombis-final.gif)
+![PyZombisPage](https://i.postimg.cc/Hn2VVQ44/pyzombis-final2.gif)
 
 In the gif above you can see:
 * An introduction video that was added in the index page.
 * The interactive interpreter added for the first lecture.
-* The division structure for the first lecture that has 16 sublectures.
+* The division structure for one of the lectures that has 5 sublectures.
 
 ## What was left to do
 * Some of the advance lectures still have code screenshots instead of interactive content. For instance, the lecture of databases: `TWP42: Bases de datos` that I was in charged of could not be concluded.
