@@ -123,41 +123,26 @@ The next table is a summary of the result of the git log with the most important
 
 
 ### Git log table to my RunestoneComponents fork master branch:
-The next table is a summary of the result of the git log with the most important commits to PyZombis master, to get the full commit report do:
-`git log --pretty=format:"| %h | %as | %<(50)%s | " --shortstat --author=angelasofiaremolinagutierrez@gmail.com --author=angela.remolina.2019@upb.edu.co
+The next table is a summary of the result of the git log with the most important commits to RunestoneComponents master, to get the full commit report do:
+`git log --pretty=format:"| %h | %as | %<(50)%s | " --shortstat --author=angelasofiaremolinagutierrez@gmail.com --author=angela.remolina.2019@upb.edu.co`
 
 | Commit   | Date       | Summary                                            | Stats                                              |
 | -------- | ---------- | -------------------------------------------------- | -------------------------------------------------- | 
-| 3f27c973 | 2021-08-16 | Merge pull request #22 from angelasofiaremolinagutierrez/brython-update |
 | 1f73185d | 2021-08-16 | Delete debug files                                 | 2 files changed, 2 deletions(-)
-| af75bc04 | 2021-08-16 | Merge branch 'master' into brython-update          |
 | 7899d658 | 2021-08-16 | General update                                     | 72 files changed, 332649 insertions(+), 7221 deletions(-)
-| 3ef8080c | 2021-08-15 | Merge pull request #20 from angelasofiaremolinagutierrez/fix-exec-bug |
 | 9d39b6b2 | 2021-08-09 | style fix                                          | 4 files changed, 6 insertions(+), 8 deletions(-)
 | 1c5d4a17 | 2021-08-09 | dist-folder                                        | 3 files changed, 15 insertions(+), 15 deletions(-)
 | a7c83445 | 2021-08-09 | Style fixes                                        | 1 file changed, 7 insertions(+), 7 deletions(-)
 | e61845e1 | 2021-08-09 | fix quotes bug                                     | 1 file changed, 4 insertions(+), 4 deletions(-)
 | f4ca3257 | 2021-08-03 | Revert "Merge branch 'RunestoneInteractive:master' into master" | 56 files changed, 269 insertions(+), 2286 deletions(-)
-| 36d9e270 | 2021-08-03 | Merge branch 'RunestoneInteractive:master' into master |
-| 33aada5e | 2021-07-30 | Merge pull request #18 from angelasofiaremolinagutierrez/output-style |
 | da2b499c | 2021-07-30 | Scrollbar always on bottom                         | 33 files changed, 4206 insertions(+), 416 deletions(-)
 | ce6fd731 | 2021-07-28 | Sticky footer                                      | 1 file changed, 17 insertions(+), 7 deletions(-)
 | ed4ed4da | 2021-07-27 | Error pre style                                    | 1 file changed, 3 insertions(+)
 | e3b69332 | 2021-07-27 | page on top, output on bottom                      | 1 file changed, 13 insertions(+), 21 deletions(-)
-| 8a94bea5 | 2021-07-26 | Merge branch 'RunestoneInteractive:master' into master |
-| 949688a4 | 2021-07-06 | Merge branch 'RunestoneInteractive:master' into master |
-| bc571134 | 2021-07-06 | Merge pull request #17 from angelasofiaremolinagutierrez/dist-PR-16 |
-| 8fb1dbbf | 2021-07-06 | Merge pull request #16 from angelasofiaremolinagutierrez/console-corrections |
 | 4f55ece9 | 2021-07-06 | dist folder for PR #16                             | 4 files changed, 48 insertions(+), 17 deletions(-)
 | d45250d0 | 2021-07-06 | Style corrections for console to display correctly | 1 file changed, 5 insertions(+), 1 deletion(-)
-| 0b61f0be | 2021-07-02 | Merge branch 'RunestoneInteractive:master' into master |
-| 3ad9bb26 | 2021-07-02 | Merge pull request #14 from angelasofiaremolinagutierrez
-| a7d1ae60 | 2021-06-18 | Concat using ${prog} instead of +prog+         | 1 file changed, 2 insertions(+), 2 deletions(-)
-| 79e18d9f | 2021-06-15 | Merge pull request #7 from angelasofiaremolinagutierrez/add-dist-folder |
+| a7d1ae60 | 2021-06-18 | Concat using ${prog} instead of +prog+             | 1 file changed, 2 insertions(+), 2 deletions(-)
 | e6b44278 | 2021-06-15 | Add dist folder                                    | 35 files changed, 310267 insertions(+), 2 deletions(-)
-| b44d1367 | 2021-06-15 | Merge pull request #5 from angelasofiaremolinagutierrez/brython-activecode |
-| a88e6aa1 | 2021-06-15 | Merge branch 'master' into brython-activecode      |
-| 1725fe76 | 2021-06-15 | Merge pull request #4 from angelasofiaremolinagutierrez/brython-activecode-template |
 | 82d391d7 | 2021-06-14 | 'python3_interpreter' activecode directive for brython | 6 files changed, 2746 insertions(+), 4280 deletions(-)
 | e418f658 | 2021-06-12 | Work-in-progress python3_interpreter activecode directive | 6 files changed, 122 insertions(+), 1 deletion(-)
 | c0ae589c | 2021-06-09 | Add the html elements needed for brython           | 1 file changed, 58 insertions(+)
